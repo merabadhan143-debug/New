@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-maroon: #681c32;
+  --color-maroon-dark: #4e1324;
+  --color-maroon-soft: #f5ecee;
+  --color-gold: #c6a15b;
+  --color-gold-dark: #8c6a27;
+  --color-gold-soft: #f4ebd8;
+  --color-ivory: #fff9f0;
+  --color-ivory-deep: #f6eee1;
+  --color-charcoal: #292929;
+  --color-ink-muted: #5c534e;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #fff9f0;
+    color: #292929;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #681c32;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Subtle decorative Indian arch & ornamental rule motif */
+.motif-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.875rem;
+}
+
+.motif-divider::before,
+.motif-divider::after {
+  content: "";
+  height: 1px;
+  width: 3.5rem;
+  background: linear-gradient(90deg, transparent, rgba(198, 161, 91, 0.75), transparent);
+}
+
+.motif-diamond {
+  width: 7px;
+  height: 7px;
+  background-color: #c6a15b;
+  transform: rotate(45deg);
+  flex-shrink: 0;
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Print optimization for document checklist */
+@media print {
+  header, footer, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+}

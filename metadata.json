@@ -1,0 +1,6 @@
+{
+  "name": "Mera Bandhan",
+  "description": "Marriage consultancy, court marriage assistance under the Special Marriage Act, Arya Samaj marriage guidance, and marriage registration support across Delhi NCR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
